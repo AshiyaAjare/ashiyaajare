@@ -17,8 +17,6 @@ I'm interested in backend engineering, AI infrastructure, and building reliable 
 
 ---
 
-## 🟢 AI Platform Status
-
 ```text
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
@@ -123,34 +121,8 @@ Built an enterprise retrieval system with:
 * LLM integration
 * Evaluation pipelines
 
----
 
-### 🤖 AI Accelerators (BFSI)
 
-Developed reusable AI backend services and workflows for banking and financial applications, focusing on scalable architecture and production deployment.
-
----
-
-### 📊 AI Observability
-
-Designed systems with production-grade monitoring using structured logging, metrics, traces, and debugging tools to improve reliability and operational visibility.
-
----
-
-## 💡 Engineering Principles
-
-I believe production software should be:
-
-* Observable
-* Reliable
-* Scalable
-* Well Documented
-* Easy to Debug
-* Easy to Maintain
-
-Every project I build aims to answer one question:
-
-> **"If this service fails at 2 AM, how quickly can another engineer understand and fix it?"**
 
 ---
 
