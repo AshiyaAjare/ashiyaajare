@@ -32,12 +32,5 @@ DevOps       Docker · Linux · GitHub Actions
 > open source
 ```
 
-### github
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ashiyaajare&show_icons=true&hide_border=true&theme=github_dark"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashiyaajare&layout=compact&hide_border=true&theme=github_dark"/>
-</p>
-
 ---
 
