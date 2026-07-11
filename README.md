@@ -1,18 +1,33 @@
 <!-- Replace this with your animated SVG once it's ready -->
 
 <p align="center">
-  <img src="./assets/neural-network.svg" width="100%" alt="AI Neural Network">
+  <img src="./assets/neural_network.svg" width="100%" alt="AI Neural Network">
 </p>
 
-<h1 align="center">Hi 👋, I'm Ashiya Ajare</h1>
-
-<h3 align="center">
-AI Platform Engineer • Backend Developer • Building Production-Grade AI Systems
-</h3>
+<h1 align="center">Hi, I'm Ashiya Ajare</h1>
 
 <p align="center">
-I enjoy building reliable AI platforms, distributed backend systems, and developer infrastructure with a strong focus on observability, scalability, and production readiness.
+Software Developer @Josh Software.
 </p>
+
+<p align="center">
+I'm interested in backend engineering, AI infrastructure, and building reliable LLM applications.
+</p>
+
+<p align="center">
+Recently I've been working on:
+</p>
+
+<p align="center">
+
+Voice AI<br>
+Retrieval-Augmented Generation (RAG)<br>
+FastAPI Services<br>
+AI Observability<br>
+Distributed Backend Systems
+
+</p>
+
 
 ---
 
