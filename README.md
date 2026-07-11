@@ -14,20 +14,6 @@ Software Developer @Josh Software.
 I'm interested in backend engineering, AI infrastructure, and building reliable LLM applications.
 </p>
 
-<p align="center">
-Recently I've been working on:
-</p>
-
-<p align="center">
-
-Voice AI<br>
-Retrieval-Augmented Generation (RAG)<br>
-FastAPI Services<br>
-AI Observability<br>
-Distributed Backend Systems
-
-</p>
-
 
 ---
 
