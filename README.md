@@ -1,130 +1,107 @@
-<!-- Replace this with your animated SVG once it's ready -->
-
+<!-- Header SVG -->
 <p align="center">
-  <img src="./assets/neural_network.svg" width="100%" alt="AI Neural Network">
+  <img src="assets/header.svg" width="100%" alt="Header">
 </p>
 
-<h1 align="center">Hi, I'm Ashiya Ajare</h1>
+```text
+┌────────────────────────────────────────────────────────────────────────────┐
+│                                                                            │
+│  ashiyaajare                                                               │
+│                                                                            │
+│  Python        Ruby         TypeScript                                     │
+│  FastAPI       Rails        React                                          │
+│  PostgreSQL    Redis        MongoDB                                        │
+│  Docker        Git          Linux                                          │
+│                                                                            │
+│  status: running                                                           │
+│                                                                            │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+## whoami
+
+Software Developer at Josh Software.
+
+I enjoy building backend systems, exploring distributed systems, and occasionally
+experimenting with AI when it solves a real problem.
+
+---
+
+## stack
 
 ```text
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Languages
+├── Python
+├── Ruby
+└── TypeScript
 
-STATUS          ● OPERATIONAL
-ROLE            Software Developer @ Josh Software
-LOCATION        Pune, India
-FOCUS           AI Platforms • Voice AI • RAG • Backend Systems
-BUILD           v2.0.0
-UPTIME          99.99%
+Backend
+├── FastAPI
+├── Ruby on Rails
+└── REST APIs
 
-━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Frontend
+├── React
+└── TypeScript
+
+Databases
+├── PostgreSQL
+├── Redis
+└── MongoDB
+
+DevOps
+├── Docker
+├── Linux
+└── GitHub Actions
 ```
 
 ---
 
-## 🚀 About Me
+## currently
 
-I'm a Software Developer with experience building production AI applications and backend services.
+```text
+• Backend Engineering
 
-My work primarily revolves around:
+• Distributed Systems
 
-* 🤖 Large Language Model (LLM) Applications
-* 🧠 Retrieval-Augmented Generation (RAG)
-* 🎙️ Real-Time Voice AI
-* ⚡ FastAPI Backend Development
-* 📊 AI Observability & Monitoring
-* 🏗️ Distributed Systems & Developer Infrastructure
+• Voice Applications
 
-I enjoy solving engineering problems where AI meets production reliability.
+• AI Systems
+
+• Open Source
+```
 
 ---
 
-## ⚙️ Tech Stack
+## repositories
 
-### Languages
+```text
+voice-banking
+supporthawk
+community-connect
+ai-interview-platform
+```
 
-<p>
-Python • Ruby • JavaScript • TypeScript • SQL
-</p>
+---
 
-### Backend
+## github
 
-<p>
-FastAPI • Django • Ruby on Rails • REST APIs • WebSockets • Celery
-</p>
+<p align="center">
 
-### AI & Machine Learning
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ashiyaajare&show_icons=true&hide_border=true&theme=github_dark"/>
 
-<p>
-Gemini • OpenAI • LangChain • LangGraph • RAG • Pipecat • Whisper • Prompt Engineering
-</p>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ashiyaajare&layout=compact&hide_border=true&theme=github_dark"/>
 
-### Vector Databases
-
-<p>
-Qdrant • FAISS • ChromaDB
-</p>
-
-### Databases
-
-<p>
-PostgreSQL • MongoDB • Redis
-</p>
-
-### Infrastructure
-
-<p>
-Docker • GitHub Actions • Linux • Nginx
-</p>
-
-### Observability
-
-<p>
-OpenTelemetry • Prometheus • Grafana • Structured Logging • Distributed Tracing
 </p>
 
 ---
 
-## 🛰️ Featured Work
+## contact
 
-### 🎙️ Voice Banking Platform
+```text
+GitHub     github.com/ashiyaajare
 
-Production voice banking platform featuring:
+LinkedIn   linkedin.com/in/<your-link>
 
-* Real-time conversational AI
-* Voice authentication
-* WebRTC-based streaming
-* Intent detection
-* Backend orchestration
-* Production deployment
-
----
-
-### 🧠 Enterprise RAG Platform
-
-Built an enterprise retrieval system with:
-
-* Semantic search
-* Vector databases
-* Intelligent chunking
-* Context retrieval
-* LLM integration
-* Evaluation pipelines
-
-
-
-
----
-
-## 🌱 Currently Learning
-
-* Kubernetes
-* Platform Engineering
-* Agentic AI
-* Model Context Protocol (MCP)
-* Event-Driven Architectures
-* Distributed Systems
-
----
-
-
-
+Email      <your-email>
+```

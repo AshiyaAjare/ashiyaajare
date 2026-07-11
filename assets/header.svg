@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="320"
+     viewBox="0 0 1200 320">
+
+  <defs>
+
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#161B22"/>
+    </linearGradient>
+
+    <filter id="shadow">
+      <feDropShadow dx="0" dy="0" stdDeviation="6" flood-color="#000"/>
+    </filter>
+
+    <style>
+      .title{
+        fill:#58A6FF;
+        font:700 22px monospace;
+      }
+
+      .text{
+        fill:#C9D1D9;
+        font:18px monospace;
+      }
+
+      .ok{
+        fill:#3FB950;
+        font:18px monospace;
+      }
+
+      .cursor{
+        fill:#58A6FF;
+      }
+    </style>
+
+  </defs>
+
+  <rect width="1200" height="320" rx="18" fill="url(#bg)"/>
+
+  <!-- Window -->
+  <rect
+      x="40"
+      y="35"
+      width="1120"
+      height="250"
+      rx="10"
+      fill="#0D1117"
+      stroke="#30363D"
+      filter="url(#shadow)"/>
+
+  <!-- Traffic lights -->
+  <circle cx="75" cy="60" r="6" fill="#FF5F56"/>
+  <circle cx="95" cy="60" r="6" fill="#FFBD2E"/>
+  <circle cx="115" cy="60" r="6" fill="#27C93F"/>
+
+  <text x="150" y="67" class="title">
+ashiyaajare@github
+  </text>
+
+  <text x="80" y="105" class="text">$ boot</text>
+
+  <text x="80" y="140" class="text">Loading Python................</text>
+  <text x="470" y="140" class="ok">OK</text>
+
+  <text x="80" y="170" class="text">Loading Ruby..................</text>
+  <text x="470" y="170" class="ok">OK</text>
+
+  <text x="80" y="200" class="text">Loading FastAPI...............</text>
+  <text x="470" y="200" class="ok">OK</text>
+
+  <text x="80" y="230" class="text">Loading PostgreSQL............</text>
+  <text x="470" y="230" class="ok">OK</text>
+
+  <text x="80" y="260" class="text">Loading Redis.................</text>
+  <text x="470" y="260" class="ok">OK</text>
+
+  <text x="620" y="140" class="text">Loading Docker................</text>
+  <text x="1020" y="140" class="ok">OK</text>
+
+  <text x="620" y="170" class="text">Loading Git...................</text>
+  <text x="1020" y="170" class="ok">OK</text>
+
+  <text x="620" y="200" class="text">Loading React................</text>
+  <text x="1020" y="200" class="ok">OK</text>
+
+  <text x="620" y="230" class="text">Loading TypeScript...........</text>
+  <text x="1020" y="230" class="ok">OK</text>
+
+  <text x="620" y="260" class="text">System Ready.</text>
+
+  <!-- Blinking cursor -->
+  <rect x="760" y="246" width="12" height="20" class="cursor">
+    <animate
+      attributeName="opacity"
+      values="1;0;1"
+      dur="1s"
+      repeatCount="indefinite"/>
+  </rect>
+
+</svg>
