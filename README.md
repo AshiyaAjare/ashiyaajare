@@ -5,16 +5,6 @@
 </p>
 
 <h1 align="center">Hi, I'm Ashiya Ajare</h1>
-
-<p align="center">
-Software Developer @Josh Software.
-</p>
-
-<p align="center">
-I'm interested in backend engineering, AI infrastructure, and building reliable LLM applications.
-</p>
-
-
 ---
 
 ```text
